@@ -1,0 +1,11 @@
+{
+  "title": "nice-locality: programs for 'Equitable defect and the locality of nice graphs'",
+  "upload_type": "software",
+  "description": "Python programs reproducing the computations in the paper by M. Mirzavaziri and D. Yaqubi on the equitable defect and the locality number of nice graphs (in the sense of Stanley).",
+  "creators": [
+    {"name": "Mirzavaziri, Madjid", "affiliation": "Ferdowsi University of Mashhad"},
+    {"name": "Yaqubi, Daniel", "affiliation": "University of Torbat-e Jam"}
+  ],
+  "license": "MIT",
+  "keywords": ["equitable colouring", "nice graph", "stable partition", "dominance order", "threshold graph"]
+}

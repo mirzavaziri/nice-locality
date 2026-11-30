@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "nice-locality: programs for "Equitable defect and the locality of nice graphs""
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Mirzavaziri
+    given-names: Madjid
+    affiliation: "Department of Pure Mathematics, Ferdowsi University of Mashhad"
+  - family-names: Yaqubi
+    given-names: Daniel
+    affiliation: "Department of Computer Science, University of Torbat-e Jam"
+repository-code: "https://github.com/mirzavaziri/nice-locality"
